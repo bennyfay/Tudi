@@ -28,7 +28,6 @@
 * 各大网盘支持;
 * 其他的不多BB,好不好用自己试试;
 ```
-
 ### 规则区分
 
 `iOS.conf`
@@ -45,29 +44,6 @@
 
 [回国规则]
 针对海外朋友适配的回国规则，国内朋友请不要使用，国内朋友请不要使用，国内朋友请不要使用，国内朋友请不要使用！；
-
-
-### 使用教程
-
-###### 1.将下方链接复制后贴入Surge连接中即可
-
-精简规则
-```sh
-https://raw.githubusercontent.com/tudi1909/Surge_rules/master/iOS_S.conf
-```
-
-
-全能规则
-```sh
-https://raw.githubusercontent.com/tudi1909/Surge_rules/master/iOS.conf
-```
-
-回国规则
-```sh
-https://raw.githubusercontent.com/tudi1909/Surge_rules/master/iOS_S_China.conf
-```
-
-###### 2.配置线路
 
 如果是日常的HTTP,HTTPS,SS5的线路自己按照选项填写即可，下方针对SS来进行配置说明
 
